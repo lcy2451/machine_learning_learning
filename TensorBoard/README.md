@@ -45,7 +45,7 @@ writer.add_scalar("Loss/train", train_loss, t)
 ```commandline
 https://docs.pytorch.org/docs/main/utils/tensorboard.html
 ```
-```commandline
+```python
 writer.add_scalars("generalization curves", {
             "Training loss": train_loss,
             "Validation loss": test_loss,
@@ -57,7 +57,7 @@ writer.add_scalars("generalization curves", {
 
 `flush()` 不会关闭 SummaryWriter，调用后仍然可以继续记录数据。
 
-可以在每次 `add_scalar` 后执行一次
+如果需要立即将日志写入磁盘，可以手动调用 flush()，但不建议频繁调用。
 
 close() 会将尚未写入的数据刷新到磁盘，并释放相关资源。因此，训练结束时直接调用 close() 即可，不必额外调用 flush()。
 
