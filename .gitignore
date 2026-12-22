@@ -23,6 +23,10 @@ checkpoint.pt
 /data/mnist/
 /卷积/data/
 /神经网络/data/
+/TensorBoard/data/
+
+# TensorBoard 本地训练日志
+/TensorBoard/runs/
 
 # 已移除车费应用遗留的本地依赖和构建产物
 /taxi-app/
